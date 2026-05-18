@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Élite Servicios de Meseros | Agencia Premium</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        dark: '#2C2C2C',
+                        cream: '#F9F6F0',
+                    },
+                    fontFamily: {
+                        elegant: ['"Times New Roman", serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+            .transition-custom { transition: all 0.4s ease; }
+            .seccion { display: none; }
+            .seccion.activa { display: block; }
+            .nav-link.activo { color: #D4AF37 !important; font-weight: bold; }
+        }
+    </style>
+</head>
+<body class="bg-cream text-dark font-elegant">
+
+    <!-- Encabezado Principal -->
+    <header class="relative h-[90vh] flex items-center justify-center bg-dark/70 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61658?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" 
+                 alt="Evento elegante" class="w-full h-full object-cover">
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-dark/80 to-dark/60 z-10"></div>
+        
+        <div class="container mx-auto px-4 relative z-20 text-center">
+            <h1 class="text-[clamp(2.5rem,6vw,4.5rem)] font-bold text-white mb-4 text-shadow uppercase tracking-wider">
+                Élite Servicios de Meseros
+            </h1>
+            <p class="text-[clamp(1.1rem,2vw,1.5rem)] text-white/90 max-w-3xl mx-auto mb-6 italic">
+                Excelencia, Elegancia y Profesionalismo en Cada Evento
+            </p>
+            <p class="text-gold text-xl font-semibold">
+                Precios accesibles desde $300 hasta $700 MXN
+            </p>
+            <button onclick="mostrarSeccion('servicios')" class="mt-10 inline-block bg-gold hover:bg-gold/90 text-white font-bold py-3 px-8 rounded-full uppercase tracking-wider transition-custom transform hover:scale-105">
+                Ver Servicios
+            </button>
+        </div>
+    </header>
+
+    <!-- Menú de Navegación -->
+    <nav class="sticky top-0 z-50 bg-dark/95 backdrop-blur-md shadow-lg">
+        <div class="container mx-auto px-4">
+            <ul class="flex flex-wrap justify-center gap-x-8 gap-y-2 py-4 text-lg">
+                <li><a id="link-nosotros" onclick="mostrarSeccion('nosotros')" class="nav-link activo text-white/80 hover:text-gold transition-custom cursor-pointer py-2">Nosotros</a></li>
+                <li><a id="link-servicios" onclick="mostrarSeccion('servicios')" class="nav-link text-white/80 hover:text-gold transition-custom cursor-pointer py-2">Servicios y Precios</a></li>
+                <li><a id="link-agenda" onclick="mostrarSeccion('agenda')" class="nav-link text-white/80 hover:text-gold transition-custom cursor-pointer py-2">Agendar Cita</a></li>
+                <li><a id="link-contrato" onclick="mostrarSeccion('contrato')" class="nav-link text-white/80 hover:text-gold transition-custom cursor-pointer py-2">Condiciones y Contrato</a></li>
+                <li><a id="link-contacto" onclick="mostrarSeccion('contacto')" class="nav-link text-white/80 hover:text-gold transition-custom cursor-pointer py-2">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+     <!-- Contenido Principal -->
+    <main class="container mx-auto px-4 py-16">
+
+        <!-- Sección: Nosotros -->
+        <section id="nosotros" class="seccion activa">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold uppercase relative inline-block after:content-[''] after:absolute after:w-24 after:h-1 after:bg-gold after:bottom-[-10px] after:left-1/2 after:-translate-x-1/2">
+                    Sobre Nosotros
+                </h2>
+            </div>
+
+            <p class="text-lg text-center max-w-4xl mx-auto mb-12 leading-relaxed">
+                Somos una agencia especializada en brindar soluciones de servicio de alta categoría, diseñada para satisfacer las necesidades de elegancia, profesionalismo y excelencia. Nos posicionamos como el aliado ideal para quienes buscan elevar la experiencia de sus celebraciones, garantizando un trato refinado, eficiencia y discreción absoluta.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-16">
+                <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-gold hover:shadow-2xl transition-custom">
+                    <h3 class="text-2xl font-bold text-dark mb-4 flex items-center gap-3">
+                        <i class="fa fa-bullseye text-gold"></i> Misión
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Ofrecer servicios de mesería de nivel superior, caracterizados por la elegancia, la capacitación integral y la atención personalizada, contribuyendo al éxito de cada evento y asegurando que cada invitado disfrute de una experiencia exclusiva y memorable.
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg border-l-4 border-gold hover:shadow-2xl transition-custom">
+                    <h3 class="text-2xl font-bold text-dark mb-4 flex items-center gap-3">
+                        <i class="fa fa-eye text-gold"></i> Visión
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed">
+                        Ser la agencia líder en servicios de meseros en la región, reconocida por nuestra excelencia operativa, estándares de calidad impecables y capacidad de adaptarnos a los requerimientos más exigentes de eventos sociales, corporativos y protocolares.
+                    </p>
+                </div>
+            </div>
+
+            <h3 class="text-center text-2xl font-bold mb-8">💎 Nuestros Valores Fundamentales</h3>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white px-6 py-3 rounded-full shadow-md font-semibold border border-gold/20 hover:bg-gold/10 transition-custom">Elegancia</span>
+                <span class="bg-white px-6 py-3 rounded-full shadow-md font-semibold border border-gold/20 hover:bg-gold/10 transition-custom">Profesionalismo</span>
+                <span class="bg-white px-6 py-3 rounded-full shadow-md font-semibold border border-gold/20 hover:bg-gold/10 transition-custom">Excelencia</span>
+                <span class="bg-white px-6 py-3 rounded-full shadow-md font-semibold border border-gold/20 hover:bg-gold/10 transition-custom">Discreción</span>
+                <span class="bg-white px-6 py-3 rounded-full shadow-md font-semibold border border-gold/20 hover:bg-gold/10 transition-custom">Calidez</span>
+            </div>
+        </section>
+
+        <!-- Sección: Servicios y Precios -->
+        <section id="servicios" class="seccion">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold uppercase relative inline-block after:content-[''] after:absolute after:w-24 after:h-1 after:bg-gold after:bottom-[-10px] after:left-1/2 after:-translate-x-1/2">
+                    Nuestros Servicios y Tarifas
+                </h2>
+                <p class="text-lg text-gray-600 mt-4">Todos los precios en <strong>Pesos Mexicanos (MXN)</strong></p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Servicio 1 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-custom border border-gray-100">
+                    <div class="h-3 bg-gold"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2">🥂 Servicio para Bodas</h3>
+                        <div class="text-gold font-bold text-xl mb-4">$550.00 – $700.00 <span class="text-sm text-gray-500 font-normal">/ hora</span></div>
+                        <p class="text-gray-600 mb-4">Personal altamente capacitado en protocolo nupcial, manejo de cristalería fina y coordinación total.</p>
+                        <ul class="space-y-1 text-gray-700 mb-4 pl-4 list-disc">
+                            <li>Uniformes de gala exclusivos</li>
+                            <li>Etiqueta nacional e internacional</li>
+                            <li>Mínimo: 4 meseros / 6 horas</li>
+                        </ul>
+                        <p class="font-semibold">Capitán de Servicio: $700.00 / hora</p>
+                    </div>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-custom border border-gray-100">
+                    <div class="h-3 bg-gold"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2">🧑‍💼 Eventos Corporativos</h3>
+                        <div class="text-gold font-bold text-xl mb-4">$450.00 – $600.00 <span class="text-sm text-gray-500 font-normal">/ hora</span></div>
+                        <p class="text-gray-600 mb-4">Formalidad, discreción y eficiencia para reuniones, cenas de gala y convenciones.</p>
+                        <ul class="space-y-1 text-gray-700 mb-4 pl-4 list-disc">
+                            <li>Presentación sobria y elegante</li>
+                            <li>Cumplimiento estricto de tiempos</li>
+                            <li>Mínimo: 3 meseros / 4 horas</li>
+                        </ul>
+                        <p class="font-semibold">Protocolo Internacional: $650.00 / hora</p>
+                    </div>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-custom border border-gray-100">
+                    <div class="h-3 bg-gold"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2">🥇 Cenas de Gala</h3>
+                        <div class="text-gold font-bold text-xl mb-4">$500.00 – $650.00 <span class="text-sm text-gray-500 font-normal">/ hora</span></div>
+                        <p class="text-gray-600 mb-4">Máxima elegancia, normas estrictas de etiqueta y servicio estilo europeo.</p>
+                        <ul class="space-y-1 text-gray-700 mb-4 pl-4 list-disc">
+                            <li>Servicio a la mesa de alto nivel</li>
+                            <li>Atención reservada y profesional</li>
+                            <li>Mínimo: 4 meseros / 5 horas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicio 4 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-custom border border-gray-100">
+                    <div class="h-3 bg-gold"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2">✨ Fiestas Privadas</h3>
+                        <div class="text-gold font-bold text-xl mb-4">$350.00 – $500.00 <span class="text-sm text-gray-500 font-normal">/ hora</span></div>
+                        <p class="text-gray-600 mb-4">Atención personalizada para cumpleaños, aniversarios y reuniones familiares.</p>
+                        <ul class="space-y-1 text-gray-700 mb-4 pl-4 list-disc">
+                            <li>Equilibrio entre cercanía y formalidad</li>
+                            <li>Servicio continuo de pasabocas</li>
+                            <li>Mínimo: 2 meseros / 4 horas</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicio 5 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-custom border border-gray-100">
+                    <div class="h-3 bg-gold"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2">🍸 Servicio de Barra Premium</h3>
+                        <div class="text-gold font-bold text-xl mb-4">$400.00 – $600.00 <span class="text-sm text-gray-500 font-normal">/ hora</span></div>
+                        <p class="text-gray-600 mb-4">Coctelería clásica y de autor, manejo de vinos y maridaje.</p>
+                        <ul class="space-y-1 text-gray-700 mb-4 pl-4 list-disc">
+                            <li>Bebidas nacionales e internacionales</li>
+                            <li>Control profesional de inventario</li>
+                            <li>Mínimo: 2 meseros / barman</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Servicio 6 -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-custom border border-gray-100">
+                    <div class="h-3 bg-gold"></div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2">📋 Servicios Básicos</h3>
+                        <div class="text-gold font-bold text-xl mb-4">$300.00 – $400.00 <span class="text-sm text-gray-500 font-normal">/ hora</span></div>
+                        <p class="text-gray-600 mb-4">Calidad y presentación impecable a precio accesible para eventos sociales y reuniones sencillas.</p>
+                        <ul class="space-y-1 text-gray-700 mb-4 pl-4 list-disc">
+                            <li>Personal capacitado y uniformado</li>
+                            <li>Atención amable y eficiente</li>
+                            <li>Mínimo: 2 meseros / 3 horas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+  
+           <!-- Sección: Agendar Cita -->
+        <section id="agenda" class="seccion">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold uppercase relative inline-block after:content-[''] after:absolute after:w-24 after:h-1 after:bg-gold after:bottom-[-10px] after:left-1/2 after:-translate-x-1/2">
+                    Agendar Cita
+                </h2>
+                <p class="text-lg text-gray-600 mt-4">Reserva nuestro servicio con anticipación y asegura tu fecha</p>
+            </div>
+
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
+                <form class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Nombre Completo</label>
+                            <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="Tu nombre y apellidos" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Teléfono de Contacto</label>
+                            <input type="tel" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="Tu número telefónico" required>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Correo Electrónico</label>
+                        <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="tucorreo@ejemplo.com" required>
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Tipo de Evento</label>
+                        <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" required>
+                            <option value="">Selecciona una opción</option>
+                            <option>Boda</option>
+                            <option>Evento Corporativo</option>
+                            <option>Cena de Gala</option>
+                            <option>Fiesta Privada / Cumpleaños</option>
+                            <option>Graduación</option>
+                            <option>Otro tipo de evento</option>
+                        </select>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Fecha del Evento</label>
+                            <input type="date" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Horario (Inicio - Fin)</label>
+                            <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="Ej: 15:00 - 23:00" required>
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Número de Meseros Requeridos</label>
+                            <input type="number" min="1" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="Cantidad" required>
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Número de Invitados Aprox.</label>
+                            <input type="number" min="10" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="Cantidad de personas">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Dirección del Evento</label>
+                        <textarea class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" rows="2" placeholder="Dirección completa, ciudad y referencia" required></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-semibold mb-2">Comentarios o Requerimientos Especiales</label>
+                        <textarea class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" rows="4" placeholder="Detalles adicionales, menú, protocolo, etc."></textarea>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <input type="checkbox" id="acepto" class="accent-gold" required>
+                        <label for="acepto" class="text-gray-700">He leído y acepto las condiciones y términos del contrato</label>
+                    </div>
+                    <button type="submit" class="w-full bg-gold hover:bg-gold/90 text-white font-bold py-3 px-8 rounded-lg transition-custom text-lg">Enviar Solicitud de Reserva</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Sección: Condiciones y Contrato -->
+        <section id="contrato" class="seccion">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold uppercase relative inline-block after:content-[''] after:absolute after:w-24 after:h-1 after:bg-gold after:bottom-[-10px] after:left-1/2 after:-translate-x-1/2">
+                    Condiciones y Contrato
+                </h2>
+                <p class="text-lg text-gray-600 mt-4">Términos, políticas y acuerdos de servicio</p>
+            </div>
+
+            <div class="max-w-3xl mx-auto bg-white p-8 rounded-2xl shadow-xl border border-gray-100 space-y-8">
+                <div>
+                    <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2"><i class="fa fa-file-text text-gold"></i> Términos Generales</h3>
+                    <p class="text-gray-700 leading-relaxed">Al contratar nuestros servicios, el cliente acepta todas las condiciones aquí establecidas. Nuestra agencia se compromete a proveer personal capacitado, uniformado y con la actitud profesional requerida para la excelencia de su evento.</p>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2"><i class="fa fa-money text-gold"></i> Forma de Pago y Anticipos</h3>
+                    <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                        <li>Se requiere un anticipo del <strong>50%</strong> del total del servicio para formalizar y reservar la fecha.</li>
+                        <li>El resto del pago se liquidará el día del evento al llegar el personal o antes de iniciar el servicio.</li>
+                        <li>Los precios están expresados en Pesos Mexicanos (MXN).</li>
+                        <li>No se incluyen propinas, estas son a consideración y gratitud del cliente.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2"><i class="fa fa-ban text-gold"></i> Políticas de Cancelación</h3>
+                    <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                        <li>Cancelación con más de 15 días de anticipación: Devolución del 80% del anticipo.</li>
+                        <li>Cancelación entre 7 y 14 días: Devolución del 50% del anticipo.</li>
+                        <li>Cancelación con menos de 7 días: <strong>No hay devolución</strong> del anticipo, por la reserva de agenda y personal.</li>
+                        <li>En caso de reprogramación, se respetará el anticipo solo si se avisa con al menos 10 días de antelación.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2"><i class="fa fa-clock-o text-gold"></i> Horarios y Tiempos</h3>
+                    <ul class="list-disc pl-6 space-y-2 text-gray-700">
+                        <li>El tiempo contratado empieza a contar desde la hora acordada de llegada al lugar del evento.</li>
+                        <li>Cada hora extra que se requiera después del tiempo contratado, se cobrará al 100% del valor hora vigente.</li>
+                        <li>El personal cuenta con tiempos de descanso y alimentación conforme a la ley, coordinados con el ritmo del evento.</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold text-dark mb-3 flex items-center gap-2"><i class="fa fa-shield text-gold"></i> Responsabilidades</h3>
+                    <p class="text-gray-700 leading-relaxed">Nuestro personal está capacitado para el manejo de alimentos, bebidas y atención. No somos responsables por daños, roturas o pérdidas de cristalería, mobiliario, decoración o pertenencias que sean propiedad del cliente o del lugar del evento, a menos que haya negligencia comprobada de nuestro personal.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Contacto -->
+        <section id="contacto" class="seccion">
+            <div class="text-center mb-16">
+                <h2 class="text-[clamp(1.8rem,4vw,3rem)] font-bold uppercase relative inline-block after:content-[''] after:absolute after:w-24 after:h-1 after:bg-gold after:bottom-[-10px] after:left-1/2 after:-translate-x-1/2">
+                    Contacto
+                </h2>
+                <p class="text-lg text-gray-600 mt-4">Estamos a tu disposición para resolver tus dudas</p>
+            </div>
+
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                <!-- Información de Contacto -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
+                    <h3 class="text-2xl font-bold text-dark mb-6">Información de Contacto</h3>
+                    <div class="space-y-4 text-lg">
+                        <div class="flex items-center gap-3">
+                            <i class="fa fa-phone text-gold text-xl"></i>
+                            <span>52 241 119 8333</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa fa-whatsapp text-gold text-xl"></i>
+                            <span>52 241 119 8333</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa fa-envelope text-gold text-xl"></i>
+                            <span>contacto:eliteservicios12.mx</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa fa-map-marker text-gold text-xl"></i>
+                            <span>Ciudad de México, México</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h4 class="font-bold text-lg mb-3">Horario de Atención:</h4>
+                        <p class="text-gray-700">Lunes a Viernes: 9:00 am - 7:00 pm<br>Sábados: 9:00 am - 2:00 pm</p>
+                    </div>
+
+                    <div class="mt-8 flex gap-4">
+                        <a href="#" class="text-gold hover:text-gold/80 text-2xl"><i class="fa fa-facebook-square"></i></a>
+                        <a href="#" class="text-gold hover:text-gold/80 text-2xl"><i class="fa fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Formulario de Mensaje Directo -->
+                <div class="bg-white p-8 rounded-2xl shadow-xl border border-gray-100">
+                    <h3 class="text-2xl font-bold text-dark mb-6">Envíanos un Mensaje</h3>
+                    <form class="space-y-4">
+                        <div>
+                            <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="Tu nombre" required>
+                        </div>
+                        <div>
+                            <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" placeholder="Tu correo electrónico" required>
+                        </div>
+                        <div>
+                            <textarea class=", w-full px-4 py-2 border border-gray-300 rounded-lg focus:border-gold focus:ring-2 focus:ring-gold/20" rows="5" placeholder="Escribe aquí tu mensaje o duda..." required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-gold hover:bg-gold/90 text-white font-bold py-2 px-4 rounded-lg transition-custom">Enviar Mensaje</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="bg-dark text-white/80 py-10 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-lg">&copy; 2025 Élite Servicios de Meseros - Agencia Premium. Todos los derechos reservados.</p>
+            <p class="text-sm mt-2">Excelencia, Elegancia y Profesionalismo en cada evento.</p>
+        </div>
+    </footer>
+
+    <!-- Script para el funcionamiento del menú -->
+    <script>
+        function mostrarSeccion(idSeccion) {
+            // Ocultar todas las secciones
+            document.querySelectorAll('.seccion').forEach(seccion => {
+                seccion.classList.remove('activa');
+            });
+            // Quitar clase activa de todos los enlaces
+            document.querySelectorAll('.nav-link').forEach(enlace => {
+                enlace.classList.remove('activo');
+            });
+            // Mostrar la sección seleccionada
+            document.getElementById(idSeccion).classList.add('activa');
+            // Marcar el enlace como activo
+            event.target.classList.add('activo');
+        }
+    </script>
+
+</body>
+</html> 
